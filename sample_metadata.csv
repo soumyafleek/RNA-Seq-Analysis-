@@ -1,0 +1,7 @@
+sample_id,condition,replicate,batch
+sample_ctrl_1,control,1,A
+sample_ctrl_2,control,2,A
+sample_ctrl_3,control,3,B
+sample_treat_1,treatment,1,A
+sample_treat_2,treatment,2,A
+sample_treat_3,treatment,3,B

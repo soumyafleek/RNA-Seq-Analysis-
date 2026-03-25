@@ -1,0 +1,24 @@
+name: rnaseq
+channels:
+  - bioconda
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - fastqc=0.12.1
+  - trimmomatic=0.39
+  - star=2.7.11a
+  - subread=2.0.6       # featureCounts
+  - r-base=4.3.1
+  - bioconductor-deseq2
+  - bioconductor-apeglm
+  - r-ggplot2
+  - r-pheatmap
+  - r-rcolorbrewer
+  - r-dplyr
+  - r-tibble
+  - pip
+  - pip:
+    - pandas
+    - numpy
+    - matplotlib
